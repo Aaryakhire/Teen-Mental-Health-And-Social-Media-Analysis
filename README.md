@@ -7,6 +7,11 @@ The project uses data collection, cleaning, analysis, visualization, and reporti
 
 ---
 
+## Dashboard
+<img width="1471" height="824" alt="Screenshot 2026-05-28 172941" src="https://github.com/user-attachments/assets/0e32efde-1074-4968-809c-a978a173b95e" />
+
+---
+
 ## Tools and Technologies Used
 - MySQL
 - Python
